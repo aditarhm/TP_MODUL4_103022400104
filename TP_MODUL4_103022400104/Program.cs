@@ -9,13 +9,11 @@ namespace TP_MODUL4_103022400104
 
         static void Main(string[] args)
         {
-            KodePos kode = new KodePos();
+            DoorMachine pintu = new DoorMachine();
 
-            Console.Write("Masukkan nama kelurahan:");
-            string Kelurahan = Console.ReadLine();
-
-            string hasil = kode.getKodePos(Kelurahan);
-            Console.WriteLine("Kode pos:" + hasil);
+            pintu.BukaPintu();
+            pintu.KunciPintu();
+            pintu.BukaPintu();
         }
     }
 }
